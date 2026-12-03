@@ -84,3 +84,7 @@ Para rodar testes de lógica, execute `node tests/smoke.cjs` (Node.js 18+). Não
 - O gabarito não confirma por si só a causa raiz de registros históricos e não autoriza retorno de equipamento à produção.
 - O aplicativo não faz login, não usa Google Analytics, não envia dados nem faz requisições de dados externos; armazenamento é local.
 - Antes de publicar, faça um teste de instalação/offline em dispositivo real e revise manualmente casos de maior risco com especialistas.
+
+## Recursos adicionais de desenvolvimento — avaliação transversal (03/12/2026)
+
+Consultar o [catálogo de bibliotecas, ferramentas e assets](additional-dev-resources.md) no planejamento de novos ciclos. Considerar as prioridades específicas deste projeto e registrar a decisão de adoção, adiamento ou rejeição com justificativa. Prototipar isoladamente, validar licença, compatibilidade, desempenho, acessibilidade, PWA offline e regressões antes de integração. Este registro não altera a ordem dos marcos vigentes, não autoriza migração de engine e não representa dependências instaladas.
